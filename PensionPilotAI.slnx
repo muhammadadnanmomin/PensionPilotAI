@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/PensionPilot.Api/PensionPilot.Api.csproj" />
+    <Project Path="backend/PensionPilot.Application/PensionPilot.Application.csproj" />
+    <Project Path="backend/PensionPilot.Domain/PensionPilot.Domain.csproj" />
+    <Project Path="backend/PensionPilot.Infrastructure/PensionPilot.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PensionPilot.IntegrationTests/PensionPilot.IntegrationTests.csproj" />
+    <Project Path="tests/PensionPilot.UnitTests/PensionPilot.UnitTests.csproj" />
+  </Folder>
+</Solution>
