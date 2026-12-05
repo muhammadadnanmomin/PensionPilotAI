@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\backend\PensionPilot.Domain\PensionPilot.Domain.csproj" />
+    <ProjectReference Include="..\..\backend\PensionPilot.Application\PensionPilot.Application.csproj" />
   </ItemGroup>
 
 </Project>

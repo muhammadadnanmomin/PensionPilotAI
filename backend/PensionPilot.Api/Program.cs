@@ -1,4 +1,14 @@
+using PensionPilot.Application.Retirement;
+using PensionPilot.Domain.Retirement;
+
 var builder = WebApplication.CreateBuilder(args);
+
+// Register retirement projection dependencies.
+builder.Services.AddSingleton<RetirementProjectionCalculator>();
+
+builder.Services.AddScoped<
+    IRetirementProjectionService,
+    RetirementProjectionService>();
 
 // Add services to the container.
 
